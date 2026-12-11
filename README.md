@@ -1,6 +1,6 @@
 # Remittances, GDP Growth, and School Enrollment in Six African Countries
 
-Do years with higher remittances (% of GDP) look different in terms of GDP growth and primary school enrollment? This project uses time series data and builds a country-year panel from World Bank data and tests that question several ways, with attention to how much the answer depends on the method.
+Do years with higher remittances (% of GDP) look different in terms of GDP growth and primary school enrollment? This project builds a country-year panel from World Bank data and tests that question several ways, with attention to how much the answer depends on the method.
 
 ## Data
 - **Source:** World Bank World Development Indicators, downloaded through the World Bank API
